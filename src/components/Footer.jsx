@@ -73,6 +73,7 @@ const Footer = () => {
       
       <div className="footer-bottom">
         <div className="container footer-bottom-container">
+          <p className="footer-copyright">&copy; {new Date().getFullYear()} Kulswamini Pratishthan Pune. All rights reserved.</p>
           <div className="developer-credit-wrapper">
             <a
               href="https://www.pritishjadhav.in/"
@@ -85,8 +86,8 @@ const Footer = () => {
                 src={developerPhoto}
                 alt="Mr. Pritish Navanath Jadhav"
                 className="developer-avatar"
-                width="68"
-                height="68"
+                width="64"
+                height="64"
               />
               <div className="developer-info">
                 <span className="developer-heading">DESIGNED &amp; DEVELOPED BY</span>
@@ -98,7 +99,6 @@ const Footer = () => {
               </span>
             </a>
           </div>
-          <p className="footer-copyright">&copy; {new Date().getFullYear()} Kulswamini Pratishthan Pune. All rights reserved.</p>
         </div>
       </div>
     </footer>
