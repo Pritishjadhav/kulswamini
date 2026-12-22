@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap');
+
 .footer {
   background-color: #222;
   color: var(--color-white);
@@ -112,8 +114,170 @@
 
 .footer-bottom {
   background-color: #111;
-  padding: 1.5rem 0;
+  padding: 1.75rem 0 1.5rem;
   text-align: center;
   color: #999;
   font-size: 0.875rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.footer-bottom-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.developer-credit-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  container-type: inline-size;
+}
+
+.developer-credit-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.15rem;
+  max-width: 100%;
+  padding: 0.65rem 1.25rem 0.65rem 0.75rem;
+  border-radius: 9999px;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  background:
+    linear-gradient(135deg, #1d1d22 0%, #141418 100%) padding-box,
+    linear-gradient(135deg, rgba(255, 153, 51, 0.6), rgba(255, 153, 51, 0.14) 50%, rgba(255, 153, 51, 0.45)) border-box;
+  border: 1.5px solid transparent;
+  box-shadow:
+    0 10px 28px rgba(0, 0, 0, 0.45),
+    0 0 22px rgba(255, 153, 51, 0.12);
+  transition:
+    transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.developer-credit-card:hover,
+.developer-credit-card:focus-visible {
+  transform: translateY(-2px);
+  outline: none;
+  background:
+    linear-gradient(135deg, #222228 0%, #17171c 100%) padding-box,
+    linear-gradient(135deg, rgba(255, 153, 51, 0.95), rgba(255, 179, 102, 0.38) 50%, rgba(255, 153, 51, 0.85)) border-box;
+  box-shadow:
+    0 14px 34px rgba(0, 0, 0, 0.55),
+    0 0 30px rgba(255, 153, 51, 0.28);
+}
+
+.developer-avatar {
+  width: 64px;
+  height: 64px;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  flex-shrink: 0;
+  border: 2px solid rgba(255, 153, 51, 0.7);
+  box-shadow: 0 0 14px rgba(255, 153, 51, 0.22);
+}
+
+.developer-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.developer-heading {
+  color: var(--color-saffron);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.developer-name {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  font-size: clamp(1rem, 0.92rem + 0.45vw, 1.25rem);
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.25;
+  margin: 0;
+}
+
+.developer-role {
+  font-size: 0.8125rem;
+  color: #b8bcc4;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.developer-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-left: 0.5rem;
+  padding: 0.55rem 1.05rem;
+  border-radius: 9999px;
+  background-color: rgba(255, 153, 51, 0.14);
+  border: 1px solid rgba(255, 153, 51, 0.55);
+  color: #ffb366;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.developer-cta-icon {
+  transition: transform 0.25s ease;
+}
+
+.developer-credit-card:hover .developer-cta,
+.developer-credit-card:focus-visible .developer-cta {
+  background-color: var(--color-saffron);
+  border-color: var(--color-saffron);
+  color: #111111;
+}
+
+.developer-credit-card:hover .developer-cta-icon,
+.developer-credit-card:focus-visible .developer-cta-icon {
+  transform: translate(2px, -2px);
+}
+
+.footer-copyright {
+  margin: 0;
+  color: #888;
+}
+
+@container (max-width: 560px) {
+  .developer-credit-card {
+    flex-wrap: wrap;
+    justify-content: center;
+    border-radius: 26px;
+    padding: 0.9rem 1.15rem;
+    gap: 0.85rem;
+    width: 100%;
+    max-width: 400px;
+  }
+
+  .developer-avatar {
+    width: 56px;
+    height: 56px;
+  }
+
+  .developer-info {
+    flex: 1 1 180px;
+  }
+
+  .developer-cta {
+    margin-left: 0;
+    width: 100%;
+    justify-content: center;
+  }
 }

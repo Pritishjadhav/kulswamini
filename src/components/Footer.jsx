@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
-import { Mail, Phone, MapPin } from 'lucide-react';
+import { Mail, Phone, MapPin, ArrowUpRight } from 'lucide-react';
+import developerPhoto from '../assets/developer-pritish.jpg';
 
 const FacebookIcon = () => <svg fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" width="20" height="20" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>;
 const TwitterIcon = () => <svg fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" width="20" height="20" viewBox="0 0 24 24"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg>;
@@ -71,8 +72,33 @@ const Footer = () => {
       </div>
       
       <div className="footer-bottom">
-        <div className="container">
-          <p>&copy; {new Date().getFullYear()} Kulswamini Pratishthan Pune. All rights reserved.</p>
+        <div className="container footer-bottom-container">
+          <div className="developer-credit-wrapper">
+            <a
+              href="https://www.pritishjadhav.in/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="developer-credit-card"
+              aria-label="Designed and Developed by Mr. Pritish Navanath Jadhav, Full Stack Developer - View Portfolio"
+            >
+              <img
+                src={developerPhoto}
+                alt="Mr. Pritish Navanath Jadhav"
+                className="developer-avatar"
+                width="68"
+                height="68"
+              />
+              <div className="developer-info">
+                <span className="developer-heading">DESIGNED &amp; DEVELOPED BY</span>
+                <h5 className="developer-name">Mr. Pritish Navanath Jadhav</h5>
+                <p className="developer-role">Full Stack Developer</p>
+              </div>
+              <span className="developer-cta">
+                View Portfolio <ArrowUpRight size={15} className="developer-cta-icon" aria-hidden="true" />
+              </span>
+            </a>
+          </div>
+          <p className="footer-copyright">&copy; {new Date().getFullYear()} Kulswamini Pratishthan Pune. All rights reserved.</p>
         </div>
       </div>
     </footer>
